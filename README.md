@@ -1,4 +1,4 @@
-# Claude Code skills
+# My Claude Code skills
 
 ## Studioctl - Altinn Studio CLI
 
